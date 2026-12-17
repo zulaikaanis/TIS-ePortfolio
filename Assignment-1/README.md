@@ -61,7 +61,7 @@ be applied in real-world educational environments.
 
 ## Project Video
 
-[Watch Our NALI 2026 Video](INSERT_VIDEO_LINK_HERE)
+[Watch Our NALI 2026 Video](https://drive.google.com/drive/folders/1aZ9aqybq4HdYNkn6fjdwOwxBBIvRi1it))
 
 ## Evidence
 
